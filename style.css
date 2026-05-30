@@ -11,7 +11,7 @@ body {
     align-items: center;
     height: 100vh;
     overflow: hidden;
-    background: whitesmoke;
+    background: rgb(170, 98, 98);
 }
 
 #text-container {
@@ -20,7 +20,7 @@ body {
     margin: 20px auto;
     line-height: 2rem;
     white-space: nowrap;
-    background: white;
+    background: rgb(151, 135, 135);
     padding: 10px;
     border-radius: 5px;
     overflow: hidden;
